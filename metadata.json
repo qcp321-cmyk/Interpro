@@ -1,0 +1,5 @@
+{
+  "name": "InterviewPrep AI",
+  "description": "An AI-powered interview preparation platform that simulates interviews based on job descriptions.",
+  "requestFramePermissions": ["microphone"]
+}
